@@ -260,9 +260,9 @@ def main():
     is_main_process = rank == 0
     
     training_config = {
-        "batch_size": 128, 
-        "gradient_accumulation_steps": 128//32,
-        "lr": 5e-5, "num_epochs": 1000, "eval_interval": 5,
+        "batch_size": 64, 
+        "gradient_accumulation_steps": 64//32,
+        "lr": 1e-5, "num_epochs": 1000, "eval_interval": 5,
         "preview_path": "/mnt/sata-4tb/imagenet_gan_training", 
         "wandb_project": "Feedback-Loop-GAN",
         "ckpt_path": "/mnt/sata-4tb/imagenet_gan_training", 
